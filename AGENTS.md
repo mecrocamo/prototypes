@@ -65,7 +65,7 @@ If a fifth product is needed, add a new color to both themes (see Styling) inste
 - **Never rename or delete a prototype folder after its link has been shared.** The folder name is part of the URL. To retire a prototype, set `archived: true` so it moves to the Archived section. Remove the card only if Mary asks, and keep the folder either way.
 - **To keep an old version visible,** add it as a subfolder, e.g. `hero-motion-comparison/v2/`, rather than overwriting the original.
 - **This repo and site are public.** Don't add anything that shouldn't be on the open internet. That includes unreleased program content or air dates, internal or personal data, credentials, and third-party artwork or show key art PBS may not have rights to share. If in doubt, ask Mary first.
-- **Don't commit font files or logos.** PBS Sans is licensed, so the page lists it in the font stack and relies on it being installed locally, with Helvetica Neue as the fallback.
+- **Don't commit font files or logos.** PBS Sans is licensed, so the page lists it in the font stack and relies on it being installed locally. Everyone else sees Albert Sans, a close free match loaded from Google Fonts, then Helvetica Neue.
 
 ## Styling
 
