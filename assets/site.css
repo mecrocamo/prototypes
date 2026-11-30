@@ -59,13 +59,13 @@ html{-webkit-text-size-adjust:100%}
 /* ============================================================
    PBS THEME — colors and type from the PBS brand guidelines.
    PBS Sans is used when it's installed on the viewer's computer
-   (it isn't hosted here); otherwise the brand fallback,
-   Helvetica Neue / Helvetica, is used.
+   (it's licensed, so it isn't hosted here); otherwise Albert Sans,
+   a close free match loaded from Google Fonts, then Helvetica Neue.
    Light: white and Cloud surfaces, Navy text, PBS Blue buttons.
    Dark: Navy and Medium Blue surfaces, white text, Teal labels.
    ============================================================ */
 :root[data-brand="pbs"]{
-  --f-body:"PBS Sans","PBSSans","Helvetica Neue",Helvetica,Arial,sans-serif;
+  --f-body:"PBS Sans","PBSSans","Albert Sans","Helvetica Neue",Helvetica,Arial,sans-serif;
   --f-wordmark:var(--f-body); --w-wordmark:900; --wordmark-spacing:.04em;
   --f-serif:var(--f-body); --serif-spacing:0;
   --f-mono:var(--f-body);
