@@ -25,7 +25,7 @@ tts-guidelines/             CTV Screen-Reader / TTS Style Guide: index.html rend
 Some prototypes live in other repos and are linked by full URL:
 
 - Moods in Media Manager: `mecrocamo/personalization`
-- TeamCraft + Design Skills, Design Versioning Playbook, and VPPA Consent Modal: `mecrocamo/starman-mary`
+- Design Versioning Playbook and VPPA Consent Modal: `mecrocamo/starman-mary`
 
 ## Adding a prototype
 
